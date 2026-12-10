@@ -19,7 +19,7 @@ class BCAI_SEO_Security {
     const MAX_LOGIN_ATTEMPTS  = 5;
     const LOCKOUT_SECONDS     = 900; // 15 minutes
     const HOMEPAGE_OPT_VER    = 'bcai_seo_homepage_version';
-    const CURRENT_HOME_VER    = '2.0';
+    const CURRENT_HOME_VER    = '3.0';
 
     public static function init() {
         // Security hardening (Lecture 08 Slides 5 & 16)
@@ -146,7 +146,7 @@ class BCAI_SEO_Security {
             : wp_get_document_title();
         $desc      = 'Enterprise WordPress compliance governance platform with Maker-Checker workflow, Google Gemini multimodal AI pre-screening, MAS financial advertising checks, SHA-256 print release receipts, and immutable audit trails.';
         $url       = is_front_page() ? home_url('/') : get_permalink();
-        $og_image  = home_url('/wp-content/plugins/brand-compliance-ai/assets/images/vnuis-logo-full.png');
+        $og_image  = home_url('/wp-content/plugins/brand-compliance-ai/assets/images/bcai-og-card.png');
 
         echo '<meta name="description" content="' . esc_attr($desc) . '">' . "\n";
         echo '<meta name="robots" content="index, follow, max-image-preview:large">' . "\n";
@@ -173,7 +173,7 @@ class BCAI_SEO_Security {
             return;
         }
 
-        $logo_url = home_url('/wp-content/plugins/brand-compliance-ai/assets/images/vnuis-logo-full.png');
+        $logo_url = home_url('/wp-content/plugins/brand-compliance-ai/assets/images/bcai-logo-full.png');
         $schema   = array(
             '@context' => 'https://schema.org',
             '@graph'   => array(
@@ -195,7 +195,7 @@ class BCAI_SEO_Security {
                 ),
                 array(
                     '@type' => 'Organization',
-                    'name'  => 'VNU-IS Capstone Project 1 — Group 6 (Brand Compliance AI)',
+                    'name'  => 'Brand Compliance AI',
                     'url'   => home_url('/'),
                     'logo'  => $logo_url,
                 ),
@@ -281,15 +281,15 @@ class BCAI_SEO_Security {
 
         $login_url = wp_login_url();
         $ref_url   = home_url('/campaign-reference-documents/');
-        $logo_url  = home_url('/wp-content/plugins/brand-compliance-ai/assets/images/vnuis-logo-full.png');
+        $logo_url  = home_url('/wp-content/plugins/brand-compliance-ai/assets/images/bcai-logo-full.png');
 
         $html = <<<HTML
 <!-- wp:html -->
 <div class="bcai-seo-landing">
   <section class="bcai-seo-hero">
     <div class="bcai-seo-hero-top">
-      <img src="{$logo_url}" alt="VNU-IS Brand Compliance AI Platform Logo" width="240" height="58" loading="eager">
-      <span class="bcai-seo-pill">INS3281 Capstone Project &middot; Group 6</span>
+      <img src="{$logo_url}" alt="Brand Compliance AI — Enterprise Marketing Governance Platform" width="268" height="64" loading="eager">
+      <span class="bcai-seo-pill">Enterprise Governance &middot; MAS Ready</span>
     </div>
     <h1>Brand Compliance AI — Marketing Asset Governance &amp; MAS Pre-Screening Platform</h1>
     <p class="bcai-seo-lead">

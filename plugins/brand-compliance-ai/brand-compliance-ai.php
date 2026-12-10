@@ -3,7 +3,7 @@
  * Plugin Name: Brand Compliance AI
  * Description: Maker-Checker marketing asset compliance platform.
  * Version: 1.0.0
- * Author: Group 6
+ * Author: Brand Compliance AI Team
  */
 
 if (!defined('ABSPATH')) {
@@ -176,11 +176,11 @@ function bcai_render_app_shell_start($active_page) {
         <aside class="bcai-sidebar">
             <a class="bcai-sidebar-brand" href="<?php echo esc_url(admin_url('admin.php?page=' . $brand_page)); ?>">
                 <span class="bcai-brand-mark" aria-hidden="true">
-                    <img class="bcai-vnuis-shield" width="32" height="32" src="<?php echo esc_url(BCAI_UI_Polish::shield_url()); ?>" alt="VNU-IS" />
+                    <img class="bcai-vnuis-shield" width="32" height="32" src="<?php echo esc_url(BCAI_UI_Polish::shield_url()); ?>" alt="Brand Compliance AI" />
                 </span>
                 <span class="bcai-brand-text-wrap">
                     <span class="bcai-brand-name">Brand Compliance<span>AI</span></span>
-                    <span class="bcai-brand-sub">VNU-IS &middot; INS3281</span>
+                    <span class="bcai-brand-sub">Governance Platform</span>
                 </span>
             </a>
 
@@ -228,7 +228,7 @@ function bcai_render_app_shell_start($active_page) {
             <div class="bcai-sidebar-user-card">
                 <div class="bcai-sidebar-user-top">
                     <span class="bcai-sidebar-footer-mark" aria-hidden="true">
-                        <img width="24" height="24" src="<?php echo esc_url(BCAI_UI_Polish::shield_url()); ?>" alt="VNU-IS" />
+                        <img width="24" height="24" src="<?php echo esc_url(BCAI_UI_Polish::shield_url()); ?>" alt="Brand Compliance AI" />
                     </span>
                     <div class="bcai-sidebar-user-meta">
                         <div class="bcai-sidebar-user-name"><?php echo esc_html($bcai_current_user->display_name ?: $bcai_current_user->user_login); ?></div>

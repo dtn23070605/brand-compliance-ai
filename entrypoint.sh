@@ -172,7 +172,7 @@ if [ "${DB_READY}" = "1" ]; then
             update_post_meta($home_id, "_yoast_wpseo_title", "Brand Compliance AI | Enterprise Marketing Asset Governance & MAS Pre-Screening");
             update_post_meta($home_id, "_yoast_wpseo_metadesc", "Enterprise WordPress CMS compliance platform with Maker-Checker workflow, Google Gemini multimodal AI pre-screening, MAS advertising rules, SHA-256 release receipts, and immutable audit trails.");
             update_post_meta($home_id, "_yoast_wpseo_focuskw", "Brand Compliance AI");
-            $logo = home_url("/wp-content/plugins/brand-compliance-ai/assets/images/vnuis-logo-full.png");
+            $logo = home_url("/wp-content/plugins/brand-compliance-ai/assets/images/bcai-og-card.png");
             update_post_meta($home_id, "_yoast_wpseo_opengraph-image", $logo);
             update_post_meta($home_id, "_yoast_wpseo_twitter-image", $logo);
         }

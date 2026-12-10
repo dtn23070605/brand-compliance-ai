@@ -1,6 +1,6 @@
 <?php
 /**
- * Brand Compliance AI — VNU-IS Branding & Comprehensive UI Polish module.
+ * Brand Compliance AI — Standalone Product Branding & Comprehensive UI Polish module.
  * Applies consistently across Admin, Checker, Maker, Login, Frontend Home,
  * and Frontend Member Reference Documents (/campaign-reference-documents/).
  */
@@ -72,7 +72,7 @@ if ( ! class_exists( 'BCAI_UI_Polish', false ) ) {
 
         public static function custom_admin_footer_text( $text ) {
             if ( self::is_plugin_admin_screen() || ! current_user_can( 'manage_options' ) ) {
-                return 'Brand Compliance AI &middot; VNU-IS Capstone Project 1 (Group 6)';
+                return 'Brand Compliance AI &middot; Enterprise Marketing Governance Platform';
             }
             return $text;
         }
@@ -86,12 +86,12 @@ if ( ! class_exists( 'BCAI_UI_Polish', false ) ) {
 
         public static function shield_url() {
             $plugin_file = dirname( __DIR__ ) . '/brand-compliance-ai.php';
-            return plugins_url( 'assets/images/vnuis-shield.png', $plugin_file );
+            return plugins_url( 'assets/images/bcai-mark.png', $plugin_file );
         }
 
         public static function full_logo_url() {
             $plugin_file = dirname( __DIR__ ) . '/brand-compliance-ai.php';
-            return plugins_url( 'assets/images/vnuis-logo-full.png', $plugin_file );
+            return plugins_url( 'assets/images/bcai-logo-full.png', $plugin_file );
         }
 
         public static function is_plugin_admin_screen() {
@@ -170,7 +170,7 @@ if ( ! class_exists( 'BCAI_UI_Polish', false ) ) {
         }
 
         public static function login_header_text() {
-            return 'Brand Compliance AI — VNU-IS';
+            return 'Brand Compliance AI';
         }
 
         public static function get_current_user_role_label() {
@@ -245,10 +245,10 @@ if ( ! class_exists( 'BCAI_UI_Polish', false ) ) {
                 }
                 body.login h1 a {
                     background-image: url('<?php echo $logo_url; ?>');
-                    background-size: 86% auto;
+                    background-size: 90% auto;
                     background-position: center;
                     background-repeat: no-repeat;
-                    width: 300px;
+                    width: 344px;
                     height: 92px;
                     margin: 0 auto 10px;
                     background-color: #ffffff;
@@ -332,7 +332,7 @@ if ( ! class_exists( 'BCAI_UI_Polish', false ) ) {
                 overflow-x: clip;
             }
 
-            /* VNU-IS Shield mark inside sidebar (strictly constrained on both admin & frontend) */
+            /* Brand Compliance AI Shield mark inside sidebar */
             body.bcai-custom-shell .bcai-brand-mark {
                 display: inline-flex !important;
                 align-items: center;
@@ -340,7 +340,8 @@ if ( ! class_exists( 'BCAI_UI_Polish', false ) ) {
                 flex: 0 0 38px !important;
                 width: 38px !important;
                 height: 38px !important;
-                background: #ffffff !important;
+                background: rgba(255, 255, 255, 0.08) !important;
+                border: 1px solid rgba(132, 228, 232, 0.28);
                 border-radius: 10px;
                 padding: 3px !important;
                 box-sizing: border-box;
@@ -392,7 +393,8 @@ if ( ! class_exists( 'BCAI_UI_Polish', false ) ) {
                 display: inline-flex !important;
                 align-items: center;
                 justify-content: center;
-                background: #ffffff !important;
+                background: rgba(255, 255, 255, 0.08) !important;
+                border: 1px solid rgba(132, 228, 232, 0.24);
                 border-radius: 8px;
                 padding: 2px !important;
                 box-sizing: border-box;
@@ -881,8 +883,8 @@ if ( ! class_exists( 'BCAI_UI_Polish', false ) ) {
                 return $content;
             }
             $banner  = '<div class="bcai-home-brand-hero">';
-            $banner .= '<img src="' . esc_url( self::full_logo_url() ) . '" alt="VNU-IS International School Logo" />';
-            $banner .= '<span class="bcai-home-brand-pill">INS3281 · Capstone Project 1</span>';
+            $banner .= '<img src="' . esc_url( self::full_logo_url() ) . '" alt="Brand Compliance AI Logo" />';
+            $banner .= '<span class="bcai-home-brand-pill">Enterprise Governance Platform</span>';
             $banner .= '</div>';
             return $banner . $content;
         }
@@ -897,8 +899,8 @@ if ( ! class_exists( 'BCAI_UI_Polish', false ) ) {
             <div class="bcai-clean-footer" role="contentinfo">
                 <div class="bcai-clean-footer-inner">
                     <div class="bcai-clean-footer-brand">
-                        <img src="<?php echo esc_url( self::shield_url() ); ?>" width="28" height="28" alt="VNU-IS Shield" />
-                        <span>Brand Compliance AI &middot; VNU-IS Capstone Project 1 (Group 6)</span>
+                        <img src="<?php echo esc_url( self::shield_url() ); ?>" width="28" height="28" alt="Brand Compliance AI" />
+                        <span>Brand Compliance AI &middot; Enterprise Marketing Governance Platform</span>
                     </div>
                     <div class="bcai-clean-footer-links">
                         <a href="<?php echo esc_url( $workspace_url ); ?>">Compliance Workspace</a>

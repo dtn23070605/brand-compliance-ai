@@ -1,7 +1,7 @@
-# Brand Compliance AI (MAM-DBS Platform)
+# Brand Compliance AI
 
-> **VNU-IS Capstone Project 1 (INS3281 — Group 6)**  
-> Enterprise WordPress CMS Marketing Asset Governance, Maker–Checker Workflow, and Multimodal AI Compliance Pre-Screening Platform.
+> **Enterprise Marketing Asset Governance & Multimodal AI Compliance Platform**  
+> Role-based Maker–Checker–Admin workflow, Google Gemini multimodal pre-screening against brand guidelines & MAS financial advertising rules, SHA-256 print release receipts, and immutable audit trails.
 
 **Live Production URL:** https://brand-compliance-ai-web-production.up.railway.app/
 
