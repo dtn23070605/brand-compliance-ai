@@ -82,4 +82,4 @@
    - `BCAI_GEMINI_MODEL=gemini-3.5-flash-lite`
 4. Generate a public domain on port `8080` and deploy.
 
-See [DEMO-GUIDE-FINAL.md](./DEMO-GUIDE-FINAL.md) for demo accounts and the full walkthrough script.
+
