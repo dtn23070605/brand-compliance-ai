@@ -10,7 +10,7 @@
 ## Key Features
 
 ### 1. Campaign & Asset Version Governance
-- Campaign management with attached Brand Guideline & Regulatory PDFs (`Northstar_Brand_Guidelines_2026.pdf`, `MAS_Financial_Advertising_Rules_SG.pdf`).
+- Campaign management with attached Brand Guideline & Regulatory PDFs .
 - Private artwork storage isolated **outside the web root** (`/var/www/data/bcai-private-artwork`), served only through authenticated PHP gateways with CSRF nonces and `no-store` headers.
 - Immutable version tracking (`v1 → v2 → ...`) — rejected drafts are never overwritten.
 - **Side-by-Side Version Comparison (`v(n-1)` vs `v(n)`)** with artwork previews, score deltas (`+100`), and Checker feedback history.
