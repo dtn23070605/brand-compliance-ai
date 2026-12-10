@@ -1,0 +1,12 @@
+# Never commit secrets or local env files
+.env
+.env.*
+!.env.example
+
+# Backups & temporary files
+*.bak*
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+node_modules/

@@ -1,0 +1,586 @@
+body.bcai-reference-member-page {
+    --bcai-navy: #163249;
+    --bcai-teal: #087f80;
+    --bcai-teal-dark: #06696a;
+    --bcai-workspace: #f3f6f9;
+    --bcai-border: #dce4eb;
+    --bcai-border-strong: #cbd7df;
+    --bcai-text: #24384a;
+    --bcai-muted: #64748b;
+    --bcai-white: #ffffff;
+    --bcai-radius-sm: 6px;
+    --bcai-radius-md: 10px;
+    --bcai-shadow-card: 0 3px 12px rgba(22, 50, 73, 0.06);
+    --bcai-font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    background: var(--bcai-workspace) !important;
+    color: var(--bcai-text);
+    font-family: var(--bcai-font-family);
+}
+
+body.bcai-reference-member-page .wp-site-blocks > header,
+body.bcai-reference-member-page .wp-site-blocks > footer {
+    display: none !important;
+}
+
+body.bcai-reference-member-page .wp-site-blocks,
+body.bcai-reference-member-page .wp-site-blocks > main,
+body.bcai-reference-member-page .wp-block-post-content {
+    box-sizing: border-box;
+    width: 100% !important;
+    max-width: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+body.bcai-reference-member-page .wp-site-blocks > main > .wp-block-group.alignfull {
+    box-sizing: border-box;
+    width: 100% !important;
+    max-width: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+body.bcai-reference-member-page .wp-block-post-title {
+    display: none !important;
+}
+
+body.bcai-reference-member-page .wp-block-post-content > .bcai-app-shell {
+    box-sizing: border-box;
+    width: 100% !important;
+    max-width: none !important;
+    margin-right: 0 !important;
+    margin-left: 0 !important;
+}
+
+body.bcai-custom-shell .bcai-app-shell {
+    display: grid;
+    grid-template-columns: 248px minmax(0, 1fr);
+    box-sizing: border-box;
+    width: 100%;
+    min-height: calc(100vh - 32px);
+    background: var(--bcai-workspace);
+    font-family: var(--bcai-font-family);
+}
+
+body.bcai-reference-member-page:not(.logged-in) .bcai-app-shell {
+    min-height: 100vh;
+}
+
+body.bcai-custom-shell .bcai-sidebar {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
+    min-width: 0;
+    min-height: calc(100vh - 32px);
+    padding: 22px 14px 16px;
+    color: #e7f0f5;
+    background: var(--bcai-navy);
+}
+
+body.bcai-custom-shell .bcai-sidebar-brand {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    min-height: 42px;
+    margin: 0 7px 34px;
+    color: #ffffff;
+    text-decoration: none;
+}
+
+body.bcai-custom-shell .bcai-sidebar-brand:hover {
+    color: #ffffff;
+}
+
+body.bcai-custom-shell .bcai-brand-mark,
+body.bcai-custom-shell .bcai-sidebar-footer-mark {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex: 0 0 38px;
+    width: 38px;
+    height: 38px;
+    color: #ffffff;
+    background: var(--bcai-teal);
+    border-radius: 11px;
+    font-size: 13px;
+    font-weight: 750;
+    letter-spacing: -0.04em;
+}
+
+body.bcai-custom-shell .bcai-brand-name {
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+}
+
+body.bcai-custom-shell .bcai-brand-name span {
+    margin-left: 3px;
+    color: #66d0c4;
+}
+
+body.bcai-custom-shell .bcai-sidebar-label {
+    margin: 0 11px 9px;
+    color: #9ab0be;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+}
+
+body.bcai-custom-shell .bcai-sidebar-nav {
+    display: grid;
+    gap: 4px;
+}
+
+body.bcai-custom-shell .bcai-sidebar-nav a {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    box-sizing: border-box;
+    min-height: 42px;
+    padding: 0 11px;
+    color: #c8d7e0;
+    border: 1px solid transparent;
+    border-radius: 8px;
+    font-size: 12px;
+    font-weight: 550;
+    text-decoration: none;
+    transition: color 0.15s ease, background-color 0.15s ease, border-color 0.15s ease;
+}
+
+body.bcai-custom-shell .bcai-sidebar-nav a .dashicons {
+    width: 18px;
+    height: 18px;
+    color: #9db4c2;
+    font-size: 18px;
+    line-height: 18px;
+}
+
+body.bcai-custom-shell .bcai-sidebar-nav a:hover,
+body.bcai-custom-shell .bcai-sidebar-nav a:focus-visible,
+body.bcai-reference-member-page .bcai-sidebar-nav[aria-label="Brand Compliance AI navigation"] a[href*="campaign-reference-documents"] {
+    color: #ffffff;
+    background: rgba(8, 127, 128, 0.28);
+    border-color: rgba(111, 205, 194, 0.25);
+}
+
+body.bcai-reference-member-page .bcai-sidebar-nav[aria-label="Brand Compliance AI navigation"] a {
+    display: none;
+}
+
+body.bcai-reference-member-page .bcai-sidebar-nav[aria-label="Brand Compliance AI navigation"] a[href*="campaign-reference-documents"] {
+    display: flex;
+}
+
+body.bcai-reference-member-page:not(.logged-in) .bcai-sidebar-label,
+body.bcai-reference-member-page:not(.logged-in) .bcai-sidebar-nav {
+    display: none;
+}
+
+body.bcai-custom-shell .bcai-sidebar-nav a:focus-visible {
+    outline: 2px solid #7de0d0;
+    outline-offset: 2px;
+}
+
+body.bcai-custom-shell .bcai-sidebar-footer {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: auto 7px 0;
+    padding-top: 20px;
+    color: #9ab0be;
+    font-size: 10px;
+}
+
+body.bcai-custom-shell .bcai-sidebar-footer-mark {
+    flex-basis: 27px;
+    width: 27px;
+    height: 27px;
+    border-radius: 8px;
+    font-size: 9px;
+}
+
+body.bcai-custom-shell .bcai-app-main {
+    box-sizing: border-box;
+    min-width: 0;
+    padding: 30px clamp(20px, 3.2vw, 48px) 48px;
+}
+
+body.bcai-custom-shell .bcai-app-main > .wrap {
+    width: 100%;
+    max-width: 1320px;
+    margin: 0 auto;
+    padding: 0;
+}
+
+body.bcai-reference-member-page .bcai-app-main > .bcai-member-reference-content {
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 1280px;
+    font-family: var(--bcai-font-family);
+    font-size: 13px;
+    font-weight: 400;
+    line-height: 1.55;
+    letter-spacing: normal;
+}
+
+body.bcai-reference-member-page .bcai-member-reference-content :not(.dashicons) {
+    font-family: var(--bcai-font-family);
+}
+
+body.bcai-custom-shell .bcai-member-page-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    margin: 0 0 24px;
+    padding: 0 0 22px;
+    border-bottom: 1px solid var(--bcai-border);
+}
+
+body.bcai-custom-shell .bcai-member-page-header h1 {
+    margin: 5px 0 6px;
+    color: var(--bcai-navy);
+    font-size: 32px;
+    font-weight: 700;
+    letter-spacing: -0.04em;
+    line-height: 1.2;
+}
+
+body.bcai-custom-shell .bcai-member-page-header p {
+    margin: 0;
+    color: var(--bcai-muted);
+    font-size: 13px;
+    font-weight: 400;
+    line-height: 1.55;
+    letter-spacing: normal;
+}
+
+body.bcai-custom-shell .bcai-eyebrow {
+    color: var(--bcai-teal);
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+}
+
+body.bcai-custom-shell .bcai-breadcrumbs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px;
+    margin: 0 0 10px;
+    color: var(--bcai-muted);
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 1.4;
+    letter-spacing: normal;
+}
+
+body.bcai-custom-shell .bcai-card,
+body.bcai-custom-shell .bcai-panel {
+    padding: 20px;
+    background: var(--bcai-white);
+    border: 1px solid var(--bcai-border);
+    border-radius: var(--bcai-radius-md);
+    box-shadow: var(--bcai-shadow-card);
+}
+
+body.bcai-custom-shell .bcai-panel-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 14px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid var(--bcai-border);
+}
+
+body.bcai-custom-shell .bcai-panel-heading h2 {
+    margin: 0 0 3px;
+    color: var(--bcai-navy);
+    font-size: 17px;
+    font-weight: 650;
+    line-height: 1.35;
+    letter-spacing: normal;
+}
+
+body.bcai-custom-shell .bcai-panel-heading p {
+    margin: 0;
+    color: var(--bcai-muted);
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 1.55;
+    letter-spacing: normal;
+}
+
+body.bcai-reference-member-page .bcai-reference-member-selector {
+    margin-bottom: 20px;
+}
+
+body.bcai-reference-member-page .bcai-reference-campaign-form {
+    display: flex;
+    align-items: flex-end;
+    gap: 12px;
+}
+
+body.bcai-reference-member-page .bcai-reference-form-field {
+    display: grid;
+    flex: 1 1 auto;
+    gap: 7px;
+    min-width: 0;
+}
+
+body.bcai-reference-member-page .bcai-reference-form-field label {
+    color: var(--bcai-text);
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1.45;
+    letter-spacing: normal;
+}
+
+body.bcai-reference-member-page .bcai-reference-form-field select {
+    box-sizing: border-box;
+    width: 100%;
+    min-height: 42px;
+    min-width: 0;
+    padding: 0 12px;
+    color: var(--bcai-text);
+    background: var(--bcai-white);
+    border: 1px solid var(--bcai-border-strong);
+    border-radius: var(--bcai-radius-sm);
+    font-family: var(--bcai-font-family);
+    font-size: 13px;
+    font-weight: 400;
+    line-height: 1.45;
+    letter-spacing: normal;
+}
+
+body.bcai-reference-member-page .button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    min-height: 42px;
+    padding: 0 16px;
+    border: 1px solid transparent;
+    border-radius: 7px;
+    font-family: var(--bcai-font-family);
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1.2;
+    letter-spacing: normal;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+body.bcai-reference-member-page .bcai-reference-campaign-form .button {
+    flex: 0 0 auto;
+    min-width: 154px;
+    white-space: nowrap;
+}
+
+body.bcai-reference-member-page .button-primary {
+    color: #ffffff;
+    background: var(--bcai-teal);
+    border-color: var(--bcai-teal);
+}
+
+body.bcai-reference-member-page .button-primary:hover,
+body.bcai-reference-member-page .button-primary:focus-visible {
+    color: #ffffff;
+    background: var(--bcai-teal-dark);
+    border-color: var(--bcai-teal-dark);
+}
+
+body.bcai-reference-member-page a:focus-visible,
+body.bcai-reference-member-page button:focus-visible,
+body.bcai-reference-member-page select:focus-visible {
+    outline: 2px solid var(--bcai-teal);
+    outline-offset: 2px;
+}
+
+body.bcai-reference-member-page .bcai-reference-member-documents {
+    box-sizing: border-box;
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+body.bcai-reference-member-page .bcai-member-document-list {
+    display: grid;
+    gap: 10px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+body.bcai-reference-member-page .bcai-member-document {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-sizing: border-box;
+    gap: 18px;
+    padding: 16px;
+    border: 1px solid var(--bcai-border);
+    border-radius: var(--bcai-radius-sm);
+    background: var(--bcai-white);
+    box-shadow: 0 1px 3px rgba(22, 50, 73, 0.035);
+}
+
+body.bcai-reference-member-page .bcai-member-document-info {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 7px 10px;
+    min-width: 0;
+}
+
+body.bcai-reference-member-page .bcai-member-document-info > strong {
+    flex-basis: 100%;
+    color: var(--bcai-navy);
+    font-size: 15px;
+    font-weight: 650;
+    line-height: 1.4;
+    letter-spacing: normal;
+    overflow-wrap: anywhere;
+}
+
+body.bcai-reference-member-page .bcai-member-document-category,
+body.bcai-reference-member-page .bcai-member-document-version,
+body.bcai-reference-member-page .bcai-member-document-sample {
+    display: inline-flex;
+    align-items: center;
+    min-height: 22px;
+    padding: 0 8px;
+    border-radius: 999px;
+    font-size: 10px;
+    font-weight: 600;
+    line-height: 1.2;
+    letter-spacing: normal;
+}
+
+body.bcai-reference-member-page .bcai-member-document-category {
+    color: #245c75;
+    background: #eaf3f7;
+}
+
+body.bcai-reference-member-page .bcai-member-document-version {
+    color: var(--bcai-muted);
+    background: var(--bcai-workspace);
+}
+
+body.bcai-reference-member-page .bcai-member-document-sample {
+    color: #7a4b00;
+    background: #fff3d6;
+}
+
+body.bcai-reference-member-page .bcai-reference-empty,
+body.bcai-reference-member-page .bcai-reference-message {
+    margin: 0;
+    padding: 16px;
+    color: var(--bcai-text);
+    background: #f7fafb;
+    border: 1px solid var(--bcai-border);
+    border-radius: var(--bcai-radius-sm);
+    border-left: 3px solid var(--bcai-teal);
+    font-size: 13px;
+    font-weight: 400;
+    line-height: 1.55;
+    letter-spacing: normal;
+}
+
+body.bcai-reference-member-page .bcai-reference-empty-state {
+    max-width: 100%;
+}
+
+@media screen and (max-width: 900px) {
+    body.bcai-custom-shell .bcai-app-shell {
+        grid-template-columns: 218px minmax(0, 1fr);
+    }
+
+    body.bcai-custom-shell .bcai-app-main {
+        padding-right: 22px;
+        padding-left: 22px;
+    }
+}
+
+@media screen and (max-width: 782px) {
+    body.bcai-custom-shell .bcai-app-shell {
+        display: block;
+        min-height: calc(100vh - 46px);
+    }
+
+    body.bcai-custom-shell .bcai-sidebar {
+        min-height: 0;
+        padding: 11px 14px 9px;
+    }
+
+    body.bcai-custom-shell .bcai-sidebar-brand {
+        min-height: 34px;
+        margin: 0 4px 10px;
+    }
+
+    body.bcai-custom-shell .bcai-brand-mark {
+        flex-basis: 32px;
+        width: 32px;
+        height: 32px;
+        border-radius: 9px;
+        font-size: 11px;
+    }
+
+    body.bcai-custom-shell .bcai-sidebar-label,
+    body.bcai-custom-shell .bcai-sidebar-footer {
+        display: none;
+    }
+
+    body.bcai-custom-shell .bcai-sidebar-nav {
+        display: flex;
+        gap: 5px;
+        overflow-x: auto;
+        padding: 0 0 2px;
+        scrollbar-width: thin;
+    }
+
+    body.bcai-custom-shell .bcai-sidebar-nav a {
+        flex: 0 0 auto;
+        min-height: 36px;
+        gap: 7px;
+        padding: 0 10px;
+        font-size: 11px;
+    }
+
+    body.bcai-custom-shell .bcai-app-main {
+        padding: 23px 20px 36px;
+    }
+
+    body.bcai-reference-member-page .bcai-member-page-header {
+        margin-bottom: 18px;
+        padding-bottom: 17px;
+    }
+
+    body.bcai-reference-member-page .bcai-member-page-header h1 {
+        font-size: 24px;
+    }
+
+    body.bcai-reference-member-page .bcai-panel {
+        padding: 16px;
+    }
+
+    body.bcai-reference-member-page .bcai-reference-campaign-form {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    body.bcai-reference-member-page .bcai-reference-form-field {
+        flex-basis: auto;
+    }
+
+    body.bcai-reference-member-page .bcai-member-document {
+        align-items: stretch;
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    body.bcai-reference-member-page .bcai-member-download {
+        width: 100%;
+    }
+}
